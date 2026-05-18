@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Head *)",
+      "Bash(awk '{print $NF}')",
+      "Bash(not exist *)",
+      "PowerShell(New-Item *)",
+      "PowerShell(docker info *)",
+      "PowerShell(docker context ls *)",
+      "PowerShell(docker --context default ps 2>&1)",
+      "PowerShell(curl *)",
+      "PowerShell(docker --context default exec -i ai4devs-modelo-de-datos-lti-2026-03-senior-db-1 psql -U LTIdbUser -d LTIdb -c \"SELECT id, title FROM \\\\\"Position\\\\\" LIMIT 5;\" 2>&1)",
+      "PowerShell(docker --context default exec ai4devs-modelo-de-datos-lti-2026-03-senior-db-1 psql -U LTIdbUser -d LTIdb -c 'SELECT id, title FROM \"Position\" LIMIT 5;' 2>&1)",
+      "PowerShell(docker --context default exec ai4devs-modelo-de-datos-lti-2026-03-senior-db-1 psql -U LTIdbUser -d LTIdb -c 'SELECT tablename FROM pg_tables WHERE schemaname=$$public$$;' 2>&1)",
+      "PowerShell(docker --context default exec ai4devs-modelo-de-datos-lti-2026-03-senior-db-1 psql -U LTIdbUser -d LTIdb -c '\\\\d \"Position\"' 2>&1)",
+      "PowerShell(docker --context default exec ai4devs-modelo-de-datos-lti-2026-03-senior-db-1 psql -U LTIdbUser -d LTIdb -c \"SELECT unnest\\(enum_range\\(NULL::\\\\\"PositionStatus\\\\\"\\)\\);\" 2>&1; docker --context default exec ai4devs-modelo-de-datos-lti-2026-03-senior-db-1 psql -U LTIdbUser -d LTIdb -c 'SELECT unnest\\(enum_range\\(NULL::\"EmploymentType\"\\)\\);' 2>&1)",
+      "PowerShell(docker --context default exec ai4devs-modelo-de-datos-lti-2026-03-senior-db-1 psql -U LTIdbUser -d LTIdb -c 'SELECT unnest\\(enum_range\\(NULL::\"PositionStatus\"\\)\\);' 2>&1)",
+      "PowerShell(docker --context default exec ai4devs-modelo-de-datos-lti-2026-03-senior-db-1 psql -U LTIdbUser -d LTIdb -c '\\\\d \"Application\"' 2>&1)",
+      "PowerShell(docker --context default exec ai4devs-modelo-de-datos-lti-2026-03-senior-db-1 psql -U LTIdbUser -d LTIdb -c '\\\\d \"Interview\"' 2>&1; docker --context default exec ai4devs-modelo-de-datos-lti-2026-03-senior-db-1 psql -U LTIdbUser -d LTIdb -c 'SELECT unnest\\(enum_range\\(NULL::\"ApplicationStatus\"\\)\\);' 2>&1)",
+      "PowerShell(docker --context default exec ai4devs-modelo-de-datos-lti-2026-03-senior-db-1 psql -U LTIdbUser -d LTIdb -c 'SELECT p.id, p.title FROM \"Position\" p;' 2>&1; docker --context default exec ai4devs-modelo-de-datos-lti-2026-03-senior-db-1 psql -U LTIdbUser -d LTIdb -c 'SELECT a.id, a.\"candidateId\", a.\"positionId\", a.\"currentInterviewStep\" FROM \"Application\" a;' 2>&1)",
+      "Bash(curl -s http://localhost:3010/positions/1/candidates)",
+      "Bash(python -m json.tool)",
+      "PowerShell(npm run *)",
+      "PowerShell(Test-NetConnection *)",
+      "PowerShell($process = Start-Process -FilePath \"cmd.exe\" -ArgumentList \"/c cd `\"D:\\\\GIT\\\\lidr\\\\Ai4devs--endpoints-LTI-2026-03-senior\\\\backend`\" && npm run dev\" -WindowStyle Hidden -PassThru; $process.Id)",
+      "PowerShell($env:DATABASE_URL = \"postgresql://LTIdbUser:D1ymf8wyQEGthFR1E9xhCq@localhost:5432/LTIdb\"; cd \"D:\\\\GIT\\\\lidr\\\\Ai4devs--endpoints-LTI-2026-03-senior\\\\backend\"; npx prisma db push 2>&1 | Select-Object -Last 15)",
+      "PowerShell($env:DATABASE_URL = \"postgresql://LTIdbUser:D1ymf8wyQEGthFR1E9xhCq@localhost:5432/LTIdb\"; cd \"D:\\\\GIT\\\\lidr\\\\Ai4devs--endpoints-LTI-2026-03-senior\\\\backend\"; npx ts-node prisma/seed.ts 2>&1)",
+      "PowerShell($env:DATABASE_URL = \"postgresql://LTIdbUser:D1ymf8wyQEGthFR1E9xhCq@localhost:5432/LTIdb\"; cd \"D:\\\\GIT\\\\lidr\\\\Ai4devs--endpoints-LTI-2026-03-senior\\\\backend\"; npx ts-node --transpile-only prisma/seed.ts 2>&1)",
+      "PowerShell($r = Invoke-WebRequest -Uri \"http://localhost:3010/positions/2/candidates\" -UseBasicParsing; Write-Host \"Raw:\" $r.Content)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)"
+    ]
+  }
+}
