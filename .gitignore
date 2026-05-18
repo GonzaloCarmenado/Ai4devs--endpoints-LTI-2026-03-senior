@@ -1,7 +1,7 @@
 # Ignore in all directories
 **/.DS_Store
-#**/.env
-**/.env.example
+**/.env
+**/.env.local
 **/node_modules
 **/prompts_master.md
 
@@ -25,4 +25,3 @@ yarn-error.log*
 .idea
 .vscode
 
-# .env
